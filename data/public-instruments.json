@@ -1,6 +1,6 @@
 {
   "sampleData": false,
-  "updatedText": "Updated 19 October 2026",
+  "updatedText": "Updated 22 November 2026",
   "publicNotice": "Open a family to compare skill requirements and availability for both camps.",
   "publicFooter": "Check with the organisers if you are unsure which camp suits your experience.",
   "profiles": {},
@@ -124,7 +124,7 @@
             ]
           },
           "senior": {
-            "status": "Open",
+            "status": "Limited",
             "summary": "Minimum Grade 3 AMEB for second/third parts.",
             "details": [
               "First parts and solos require AMEB Grade 4–5+.",
@@ -433,7 +433,7 @@
           "id": "instrument-564d1566bcebee5079498c74",
           "name": "Tuned Percussion",
           "junior": {
-            "status": "Open",
+            "status": "Limited",
             "summary": "Around AMEB Grade 1–2.",
             "details": [
               "A couple of years of tuition is recommended.",
@@ -453,7 +453,7 @@
           "id": "instrument-7c580f23b197da06ffda342d",
           "name": "Untuned Percussion",
           "junior": {
-            "status": "Open",
+            "status": "Full",
             "summary": "Around AMEB Grade 1–2.",
             "details": [
               "A couple of years of tuition is recommended.",
@@ -471,7 +471,7 @@
           "id": "instrument-2194440f4ff07e1a276b4629",
           "name": "Timpani",
           "junior": {
-            "status": "Open",
+            "status": "Limited",
             "summary": "Around AMEB Grade 1–2.",
             "details": []
           },
@@ -487,7 +487,7 @@
           "id": "instrument-4282b80286be4a3ffe4855a9",
           "name": "Drum Kit",
           "junior": {
-            "status": "Open",
+            "status": "Full",
             "summary": "Around AMEB Grade 2+",
             "details": [
               "A couple of years of tuition is recommended.",

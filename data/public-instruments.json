@@ -1,6 +1,6 @@
 {
   "sampleData": false,
-  "updatedText": "Updated 22 November 2026",
+  "updatedText": "Updated 23 November 2026",
   "publicNotice": "Open a family to compare skill requirements and availability for both camps.",
   "publicFooter": "Check with the organisers if you are unsure which camp suits your experience.",
   "profiles": {},
@@ -433,7 +433,7 @@
           "id": "instrument-564d1566bcebee5079498c74",
           "name": "Tuned Percussion",
           "junior": {
-            "status": "Limited",
+            "status": "Full",
             "summary": "Around AMEB Grade 1–2.",
             "details": [
               "A couple of years of tuition is recommended.",
@@ -471,7 +471,7 @@
           "id": "instrument-2194440f4ff07e1a276b4629",
           "name": "Timpani",
           "junior": {
-            "status": "Limited",
+            "status": "Full",
             "summary": "Around AMEB Grade 1–2.",
             "details": []
           },
@@ -575,7 +575,7 @@
             "details": []
           },
           "senior": {
-            "status": "Unverified",
+            "status": "Open",
             "summary": "Minimum AMEB Grade 6 or equivalent with strong sight-reading ability.",
             "details": []
           }

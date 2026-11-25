@@ -1,6 +1,6 @@
 {
   "sampleData": false,
-  "updatedText": "Updated 23 November 2026",
+  "updatedText": "Updated 25 November 2026",
   "publicNotice": "Open a family to compare skill requirements and availability for both camps.",
   "publicFooter": "Check with the organisers if you are unsure which camp suits your experience.",
   "profiles": {},
@@ -13,7 +13,7 @@
           "name": "Violin 1",
           "junior": {
             "status": "Open",
-            "summary": "Around AMEB Grade 1–2 or State Curriculum Level 4 (strings).",
+            "summary": "AMEB Grade 1–2 or State Curriculum Level 4 (strings).",
             "details": [
               "A couple of years of tuition is recommended.",
               "Reading notes is essential.",
@@ -34,9 +34,9 @@
           "name": "Violin 2",
           "junior": {
             "status": "Open",
-            "summary": "Around AMEB Grade 1–2 or State Curriculum Level 4 (strings).",
+            "summary": "Minimum Prelim. Grade AMEB  or State Curriculum Level 3 (strings).",
             "details": [
-              "A couple of years of tuition is recommended.",
+              "Preliminary Grade for Violin 2 parts",
               "Reading notes is essential.",
               "Know simpler keys: concert C, F, G and D major."
             ]
@@ -52,7 +52,7 @@
           "name": "Viola",
           "junior": {
             "status": "Open",
-            "summary": "Around AMEB Grade 1–2 or State Curriculum Level 4 (strings).",
+            "summary": "Minimum AMEB Grade 1 or State Curriculum Level 4 (strings).",
             "details": [
               "A couple of years of tuition is recommended.",
               "Reading notes is essential.",
@@ -70,7 +70,7 @@
           "name": "Cello",
           "junior": {
             "status": "Open",
-            "summary": "Around AMEB Grade 1–2 or State Curriculum Level 4 (strings).",
+            "summary": "Minimum AMEB Grade 1 or State Curriculum Level 4 (strings).",
             "details": [
               "A couple of years of tuition is recommended.",
               "Reading notes is essential.",
@@ -90,7 +90,7 @@
           "name": "Double Bass",
           "junior": {
             "status": "Open",
-            "summary": "Around AMEB Grade 1–2 or State Curriculum Level 4 (strings).",
+            "summary": "Minimum AMEB Grade 1 or State Curriculum Level 4 (strings).",
             "details": [
               "A couple of years of tuition is recommended.",
               "Reading notes is essential.",

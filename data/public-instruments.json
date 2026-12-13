@@ -1,6 +1,6 @@
 {
   "sampleData": false,
-  "updatedText": "Updated 28 November 2026",
+  "updatedText": "Updated 13 December 2026",
   "publicNotice": "Open a family to compare skill requirements and availability for both camps.",
   "publicFooter": "Check with the organisers if you are unsure which camp suits your experience.",
   "profiles": {},
@@ -124,7 +124,7 @@
             ]
           },
           "senior": {
-            "status": "Full",
+            "status": "Closed",
             "summary": "Minimum Grade 3 AMEB for second/third parts.",
             "details": [
               "First parts and solos require AMEB Grade 4–5+.",
@@ -514,7 +514,7 @@
             "details": []
           },
           "senior": {
-            "status": "Open",
+            "status": "Closed",
             "summary": "Sing in tune. Part-singing experience is strongly recommended; music reading helps, but quick learners do not need to read music.",
             "details": []
           }
@@ -528,7 +528,7 @@
             "details": []
           },
           "senior": {
-            "status": "Open",
+            "status": "Closed",
             "summary": "Sing in tune. Part-singing experience is strongly recommended; music reading helps, but quick learners do not need to read music.",
             "details": []
           }
@@ -542,7 +542,7 @@
             "details": []
           },
           "senior": {
-            "status": "Open",
+            "status": "Closed",
             "summary": "Sing in tune. Part-singing experience is strongly recommended; music reading helps, but quick learners do not need to read music.",
             "details": []
           }
@@ -556,7 +556,7 @@
             "details": []
           },
           "senior": {
-            "status": "Open",
+            "status": "Closed",
             "summary": "Sing in tune. Part-singing experience is strongly recommended; music reading helps, but quick learners do not need to read music.",
             "details": []
           }

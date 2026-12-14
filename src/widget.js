@@ -10,7 +10,10 @@ function render(root,width){
 const camps=[{key:"junior",label:"Junior Camp"},{key:"senior",label:"Senior Camp"}];
 function el(tag,cls,text){const n=document.createElement(tag);if(cls)n.className=cls;if(text!==undefined)n.textContent=text;return n;}
 const container=root.getElementById("families");
-data.groups.forEach((group,i)=>{
+// ---- SHOW VOCALS BY ENABLING THIS LINE ---- //
+   //data.groups.forEach((group,i)=>{
+// ---- HIDE VOCALS BY ENABLING THIS LINE ---- //
+data.groups.filter(group => group.name !== "Vocals").forEach((group, i) => {
  const family=el("details","family adventure-plain-panel");family.open=i===0;
  const summary=el("summary"),heading=el("h2","",group.name),count=el("span","count",`${group.items.length} ${group.name==="Vocals"?"parts":"instruments"}`),toggle=el("span","toggle");toggle.setAttribute("aria-hidden","true");heading.append(count);summary.append(heading,toggle);family.append(summary);
  const wrap=el("div","family-content"),table=el("table");table.setAttribute("aria-label",`${group.name}: Junior and Senior Camp comparison${data.sampleData?" — unverified sample":""}`);
